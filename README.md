@@ -1,3 +1,3 @@
 # shorkot-cantt
 Student: Zarrish Mary
-BBA student
+Student: Angel Mary (Section A)
